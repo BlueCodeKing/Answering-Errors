@@ -1,0 +1,209 @@
+div.mainContent {
+    margin: 20px 10px 0;
+}
+
+div.mainContent article {
+    background-color: blue;
+    border-radius: 10px;
+    border: solid 4px white;
+    margin-bottom: 20px;
+}
+
+div.mainContent article h1 {
+    background-color: navy;
+    font-size: 20px;
+    text-align: center;
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 6px 6px 0 0;
+    border-bottom: solid 4px white;
+}
+
+div.text {
+    border-radius: 0 0 6px 6px;
+}
+
+div.mainContent article h2 {
+    font-size: 25px;
+    padding: 0 0 10px;
+}
+
+div.mainContent article div.text {
+    padding: 10px;
+    font-size: 18px;
+    color: white;
+    background-color: blue;
+}
+
+div.mainContent article div.text p {
+    padding: 0 0 10px;
+}
+
+div.mainContent article div.text p:last-child {
+    padding: 0;
+}
+
+div.mainContent article div.text p u {
+    cursor: pointer;
+}
+
+div.mainContent div.otherArticles {
+    margin: 20px 0;
+    background-color: blue;
+    border-radius: 10px;
+    border: solid 4px white;
+}
+
+div.mainContent div.otherArticles h2 {
+    background-color: navy;
+    font-size: 20px;
+    text-align: center;
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 6px 6px 0 0;
+    border-bottom: solid 4px white;
+}
+
+@media (min-width: 500px) {
+
+    div.mainContent {
+        margin: 20px 50px 0;
+    }
+
+    div.mainContent article h1 {
+        font-size: 25px;
+        padding: 15px;
+    }
+
+    div.mainContent article h2 {
+        font-size: 25px;
+    }
+
+    div.mainContent article div.text {
+        font-size: 20px;
+        padding: 15px;
+    }
+
+    div.mainContent div.otherArticles h2 {
+        font-size: 25px;
+        padding: 15px;
+    }
+
+}
+
+@media (min-width: 750px) {
+
+    div.mainContent {
+        margin: 40px 12% 0;
+    }
+
+    div.mainContent article h1 {
+        font-size: 30px;
+        padding: 20px;
+    }
+
+    div.mainContent article h2 {
+        font-size: 30px;
+    }
+
+    div.mainContent article div.text {
+        font-size: 22px;
+        padding: 20px;
+    }
+
+    div.mainContent article div.text p {
+        padding: 0 0 15px;
+    }
+
+    div.mainContent div.otherArticles h2 {
+        font-size: 30px;
+        padding: 20px;
+    }
+
+}
+
+@media (min-width: 1600px) {
+
+    div.mainContent {
+        margin: 40px 20% 0;
+    }
+
+    div.mainContent article h1 {
+        font-size: 35px;
+        padding: 25px;
+    }
+
+    div.mainContent article h2 {
+        font-size: 35px;
+        padding: 0 0 15px;
+    }
+
+    div.mainContent article div.text {
+        font-size: 25px;
+        padding: 25px;
+    }
+
+    div.mainContent div.otherArticles h2 {
+        font-size: 35px;
+        padding: 25px;
+    }
+
+}
+
+@media (min-width: 2000px) {
+
+    div.mainContent {
+        margin: 40px 20% 0;
+    }
+
+    div.mainContent article h1 {
+        font-size: 40px;
+        padding: 30px;
+    }
+
+    div.mainContent article h2 {
+        font-size: 40px;
+        padding: 0 0 20px;
+    }
+
+    div.mainContent article div.text {
+        font-size: 30px;
+        padding: 30px;
+    }
+
+    div.mainContent div.otherArticles h2 {
+        font-size: 40px;
+        padding: 30px;
+    }
+
+}
+
+@media (min-width: 2500px) {
+
+    div.mainContent {
+        margin: 40px 22% 0;
+    }
+
+    div.mainContent article h1 {
+        font-size: 50px;
+        padding: 40px;
+    }
+
+    div.mainContent article h2 {
+        font-size: 50px;
+        padding: 0 0 30px;
+    }
+
+    div.mainContent article div.text {
+        font-size: 35px;
+        padding: 40px;
+    }
+
+    div.mainContent div.otherArticles h2 {
+        font-size: 50px;
+        padding: 40px;
+    }
+
+}
