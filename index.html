@@ -16,18 +16,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
+    <!-- STYLESHEETS -->
+
+    <link rel="stylesheet" href="styles/all.css">
+    <link rel="stylesheet" href="styles/headerAndNav.css">
+
     <!-- ICON -->
 
     <link rel="icon" href="images/icon.png">
-
-    <!-- STYLES SHEETS -->
-
-    <link rel="stylesheet" href="styles/all.css">
-    <link rel="stylesheet" href="styles/header.css">
-    <link rel="stylesheet" href="styles/nav.css">
-    <link rel="stylesheet" href="styles/menu1.css">
-    <link rel="stylesheet" href="styles/footer.css">
-
 
     <!-- TITLE -->
 
@@ -38,86 +34,43 @@
 <!-- BODY -->
 
 <body>
-
-    <!-- HEADER -->
     
+    <!-- HEADER -->
+
     <header>
 
-        <div class="logo"><a href="index.html"><span>Answering</span> <span>Errors</span></a></div>
+        <div class="logo"><a href="index.html"><p>Answering</p><p>Errors</p></a></div>
 
-        <div class="menuIconOpen" id="openMenu" onclick="openMenu()">
+        <div class="menuIcon" onclick="openMenu()">
             <div></div>
             <div></div>
             <div></div>
-        </div>
-
-        <div class="headerLinks">
-            <a href="index.html" class="active">Home</a>
-            <a href="arguments.html">Arguments</a>
-            <a href="rebuttals.html">Rebuttals</a>
-            <a href="benefits.html">Benefits</a>
-            <a href="about.html">About</a>
         </div>
 
     </header>
 
-    <!-- NAVIGATION -->
+    <!-- NAV -->
 
-    <nav id="menu">
-        
-        <button class="menuIconClose" type="button" aria-label="Close navigation" onclick="closeMenu()">
+    <nav id="navigation">
+
+        <div class="closeIcon" onclick="closeIcon()">
             <div></div>
             <div></div>
-        </button>
-
-        <div class="links">
-            <a href="index.html" class="active">Home</a>
-            <a href="arguments.html">Arguments</a>
-            <a href="rebuttals.html">Rebuttals</a>
-            <a href="benefits.html">Benefits</a>
-            <a href="about.html">About</a>
         </div>
 
     </nav>
 
-    <!-- MAIN CONTENT-->
+    <!-- MAIN -->
 
-    <main>
-
-        <div class="menuSmallScreens">
-
-            <div>
-                <a href="arguments.html">
-                    <p>Arguments</p>
-                    <p>0 Articles</p>
-                </a>
-            </div>
-
-            <div>
-                <a href="rebuttals.html">
-                    <p>Rebuttals</p>
-                    <p>1 Article</p>
-                </a>
-            </div>
-
-            <div>
-                <a href="benefits.html">
-                    <p>Benefits</p>
-                    <p>0 Articles</p>
-                </a>
-            </div>
-
-        </div>
-
-    </main>
+    <main></main>
 
     <!-- FOOTER -->
 
     <footer></footer>
 
-    <!-- SCRIPTING LINK -->
+    <!-- SCRIPT -->
 
-    <script src="scripts/index.js"></script>
+    <script src="scripts/main.js"></script>
 
 </body>
 </html>

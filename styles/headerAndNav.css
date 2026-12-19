@@ -1,0 +1,83 @@
+header {
+    background-image: linear-gradient(dodgerblue, blue);
+    height: 70px;
+    width: 100%;
+}
+
+header div.logo a {
+    color: white;
+    text-decoration: none;
+}
+
+header div.logo a p {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+header div.logo a p:first-child {
+    position: fixed;
+    top: 3px;
+    left: 10px;
+}
+
+header div.logo a p:last-child {
+    position: fixed;
+    top: 30px;
+    left: 10px;
+}
+
+header div.menuIcon {
+    display: flex;
+    flex-direction: column;
+    width: 35px;
+    height: 30px;
+    float: right;
+    margin-top: 20px;
+    margin-right: 20px;
+    justify-content: space-between;
+}
+
+header div.menuIcon div {
+    background-color: white;
+    height: 6px;
+    border-radius: 3px;
+}
+
+/* NAV */
+
+nav {
+    background-color: #252525;
+    height: 100dvh;
+    width: 100vw;
+    z-index: 1000;
+    position: fixed;
+    top: 0;
+    right: -100vw;
+    transition: .35s;
+}
+
+nav div.closeIcon {
+    width: 35px;
+    height: 35px;
+    margin: 20px 20px 0 0;
+    float: right;
+}
+
+nav div.closeIcon div {
+    background-color: white;
+    height: 6px;
+    width: 40px;
+    border-radius: 3px;
+}
+
+nav div.closeIcon div:first-child {
+    position: fixed;
+    transform: rotatez(45deg);
+    top: 33px;
+}
+
+nav div.closeIcon div:last-child {
+    position: fixed;
+    transform: rotatez(-45deg);
+    top: 33px;
+}
