@@ -10,8 +10,8 @@ main div.column div.block {
 
 main div.column div.block p.title {
     text-align: center;
-    margin: 8px;
-    font-size: 23px;
+    margin: 10px;
+    font-size: 25px;
     font-weight: bold;
     color: white;
 }
@@ -24,8 +24,8 @@ main div.column div.block div.option a {
 main div.column div.block div.option a p {
     background-color: navy;
     margin: 0 5px 4px;
-    padding: 7px;
-    font-size: 22px;
+    padding: 10px;
+    font-size: 25px;
     font-weight: bold;
     text-align: center;
 }
