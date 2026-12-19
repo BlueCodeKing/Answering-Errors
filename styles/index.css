@@ -1,0 +1,36 @@
+main div.column {
+    margin: 0 18px 18px;
+}
+
+main div.column div.block {
+    background-color: blue;
+    border-radius: 8px;
+    margin-top: 18px;
+}
+
+main div.column div.block p.title {
+    text-align: center;
+    margin: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+main div.column div.block div.option a {
+    color: white;
+    text-decoration: none;
+}
+
+main div.column div.block div.option a p {
+    background-color: navy;
+    margin: 0 5px 4px;
+    padding: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+main div.column div.block div.option:last-child a p {
+    margin-bottom: 5px;
+    border-radius: 0 0 5px 5px;
+}
