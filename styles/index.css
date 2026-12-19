@@ -5,7 +5,8 @@ main div.column {
 main div.column div.block {
     background-color: blue;
     border-radius: 8px;
-    margin-top: 18px;
+    margin: 18px auto;
+    max-width: 850px;
 }
 
 main div.column div.block p.title {
@@ -28,6 +29,11 @@ main div.column div.block div.option a p {
     font-size: 25px;
     font-weight: bold;
     text-align: center;
+    transition: .35s;
+}
+
+main div.column div.block div.option a p:hover {
+    background-color: rgb(0, 128, 255);
 }
 
 main div.column div.block div.option:last-child a p {

@@ -16,13 +16,13 @@ header div.logo a p {
 
 header div.logo a p:first-child {
     position: fixed;
-    top: 3px;
+    top: 4px;
     left: 10px;
 }
 
 header div.logo a p:last-child {
     position: fixed;
-    top: 30px;
+    top: 31px;
     left: 10px;
 }
 
@@ -35,6 +35,7 @@ header div.menuIcon {
     margin-top: 20px;
     margin-right: 20px;
     justify-content: space-between;
+    overflow-x: hidden;
 }
 
 header div.menuIcon div {
