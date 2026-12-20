@@ -40,3 +40,20 @@ main div.column div.block div.option:last-child a p {
     margin-bottom: 5px;
     border-radius: 0 0 5px 5px;
 }
+
+@media (min-width: 1000px) {
+
+    main div.column {
+        margin: 10px 18px 18px;
+    }
+
+    main div.column div.block p.title {
+        font-size: 35px;
+    }
+
+    main div.column div.block div.option a p {
+        padding: 12px;
+        font-size: 30px;
+    }
+    
+}

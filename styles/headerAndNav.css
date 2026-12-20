@@ -36,12 +36,17 @@ header div.menuIcon {
     margin-right: 20px;
     justify-content: space-between;
     overflow-x: hidden;
+    cursor: pointer;
 }
 
 header div.menuIcon div {
     background-color: white;
     height: 6px;
     border-radius: 3px;
+}
+
+header div.headerNavigation {
+    display: none;
 }
 
 /* NAV */
@@ -62,6 +67,7 @@ nav div.closeIcon {
     height: 35px;
     margin: 20px 20px 0 0;
     float: right;
+    cursor: pointer;
 }
 
 nav div.closeIcon div {
@@ -81,4 +87,37 @@ nav div.closeIcon div:last-child {
     position: fixed;
     transform: rotatez(-45deg);
     top: 33px;
+}
+
+nav div.navColumn {
+    height: 70dvh;
+    display: flex;
+    flex-direction: column;
+    margin-top: 15dvh;
+    justify-content: space-between;
+}
+
+nav div.navColumn div {
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+nav div.navColumn div a {
+    color: white;
+    text-decoration: none;
+    transition: .35s;
+}
+
+nav div.navColumn div a.active, nav div.navColumn div a:hover {
+    color: dodgerblue;
+}
+
+@media (min-width: 450px) {
+
+    nav {
+        max-width: 380px;
+        border-left: solid white 4px;
+    }
+
 }
