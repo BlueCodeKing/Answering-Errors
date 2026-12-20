@@ -15,13 +15,13 @@ header div.logo a p {
 }
 
 header div.logo a p:first-child {
-    position: fixed;
+    position: absolute;
     top: 4px;
     left: 10px;
 }
 
 header div.logo a p:last-child {
-    position: fixed;
+    position: absolute;
     top: 31px;
     left: 10px;
 }

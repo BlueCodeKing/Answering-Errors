@@ -5,7 +5,7 @@ main div.column {
 main div.column div.block {
     background-color: blue;
     border-radius: 8px;
-    margin: 18px auto;
+    margin: 18px auto 25px;
     max-width: 850px;
 }
 
