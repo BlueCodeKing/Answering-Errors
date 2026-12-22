@@ -1,0 +1,38 @@
+main article {
+    margin: 18px;
+    background-color: blue;
+    border-radius: 8px;
+}
+
+main article h1 {
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 25px;
+}
+
+main div.content {
+    background-color: navy;
+    margin: 0 4px 4px;
+    padding-top: 4px;
+}
+
+main div.content h2 {
+    color: white;
+    padding: 4px 4px 4px 8px;
+}
+
+main div.content p {
+    color: white;
+    padding: 4px 4px 4px 8px;
+    font-size: 20px;
+}
+
+@media (min-width: 850px) {
+
+    main article {
+        width: 850px;
+        margin: 0 auto 18px
+    }
+
+}
